@@ -49,7 +49,7 @@ Below is a list of the all API resources currently available through the Web API
 - [Users](https://create.highrise.game/learn/web-api/endpoints/invoke_get_user)
 - [Rooms](https://create.highrise.game/learn/web-api/endpoints/invoke_get_room)
 - [Posts](https://create.highrise.game/learn/web-api/endpoints/invoke_get_post)
-- [Items](https://create.highrise.game/learn/web-api/endpoints/invoke_get_item)
+- [Items](https://create.highrise.game/learn/web-api/endpoints/invoke_get_item): the free items a bot may wear without owning them
 - [Grabs](https://create.highrise.game/learn/web-api/endpoints/invoke_get_grab)
 
 ## **API Responses**
