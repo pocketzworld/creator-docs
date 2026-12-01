@@ -50,7 +50,7 @@ Below is a list of the all API resources currently available through the Web API
 - [Rooms](https://create.highrise.game/learn/web-api/endpoints/invoke_get_room)
 - [Posts](https://create.highrise.game/learn/web-api/endpoints/invoke_get_post)
 - [Items](https://create.highrise.game/learn/web-api/endpoints/invoke_get_item)
-- [Grabs](https://create.highrise.game/learn/web-api/endpoints/invoke_get_grab)
+- [Grabs](https://create.highrise.game/learn/web-api/endpoints/invoke_get_grab): grabs that are running now. A grab that has ended isn't listed, and asking for it by id returns 404.
 
 ## **API Responses**
 
@@ -78,7 +78,9 @@ All responses are in JSON format. Here is an example response:
 
 ## **Rate Limiting**
 
-We implement rate limiting to ensure fair usage of the API. If a rate limit is surpassed within a designated time period, the API will respond with a HTTP 429 Too Many Requests status code. This mechanism helps prevent potential abuse and maintain the overall stability and reliability of the API service for all our users.
+We implement rate limiting to ensure fair usage of the API. If a rate limit is surpassed within a designated time period, the API will respond with a HTTP 429 Too Many Requests status code and a `Retry-After` header giving the seconds to wait. This mechanism helps prevent potential abuse and maintain the overall stability and reliability of the API service for all our users.
+
+The item and grab endpoints have tighter limits than the rest, sized for looking things up rather than copying the catalog. Limits are counted per client address (per /64 for IPv6).
 
 ## **Authentication**
 
