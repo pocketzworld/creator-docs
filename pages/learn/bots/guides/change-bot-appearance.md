@@ -150,7 +150,7 @@ A bot can equip any item in its inventory. These items can be fetched and manage
 
 For a bot to equip a new item, it has to own at least one copy of that item in its inventory. The bot can equip these items by referencing the item's unique ID when making a GetInventoryRequest.
 
-Bots can also equip any free item: clothing of rarity `none`, or of rarity `common` or `uncommon` that isn't tradable and isn't due to become tradable. The items API lists exactly these items (https://webapi.highrise.game/items), and `rarity=none` narrows it to the first kind (https://webapi.highrise.game/items?rarity=none).
+Bots can also equip any free item: clothing of rarity `none`, or of rarity `common` or `uncommon` that isn't tradable and isn't due to become tradable. Items of rarity `none` can be found in the items API (https://webapi.highrise.game/items?rarity=none).
 
 An interesting aspect of the bot's outfit capabilities is the ability to purchase items from the Highrise store. A bot can buy a new item that's available in the store for gold, by using the `buy_item("item_id")` function or the `BuyItemRequest` API call. Remember that the bot can only purchase items that are directly purchasable with gold from the shop—items in grabs or item collections are off-limits.
 
