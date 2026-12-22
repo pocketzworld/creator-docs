@@ -49,6 +49,8 @@ They may not be used as bases for any regular Concept.
 
 [Hirasuni](https://highrise.game/catalog/designer-profile/Hirasuni)
 
+[iPoppys](https://highrise.game/catalog/designer-profile/iPoppys)
+
 [_Kenopsia_](https://highrise.game/catalog/designer-profile/_Kenopsia_)
 
 [krysiis](https://highrise.game/catalog/designer-profile/krysiis)
@@ -145,6 +147,8 @@ They may not be used as bases for any regular Concept.
 
 [theCelia](https://highrise.game/catalog/designer-profile/theCelia)
 
+[therealDUCK](https://highrise.game/catalog/designer-profile/therealDUCK)
+
 [tkattkat](https://highrise.game/catalog/designer-profile/tkattkat)
 
 [Torotoxism](https://highrise.game/catalog/designer-profile/Torotoxism)
@@ -170,6 +174,8 @@ They may not be used as bases for any regular Concept.
 [yokolatte](https://highrise.game/catalog/designer-profile/yokolatte)
 
 [_ _yuppi_ _](https://highrise.game/catalog/designer-profile/_yuppi_)
+
+[wmolls](https://highrise.game/catalog/designer-profile/wmolls)
 
 [xBLSSD](https://highrise.game/catalog/designer-profile/xBLSSD)
 
